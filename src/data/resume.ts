@@ -66,6 +66,18 @@ export const education: EducationEntry[] = [
 
 export const experience: ExperienceEntry[] = [
   {
+    // Incoming co-op; contract signed 2026-12-10. Add bullets once the term starts.
+    id: 'avidrone',
+    organization: 'Avidrone Aerospace',
+    role: 'UAS Firmware Development Intern (Co-op)',
+    url: 'https://avidrone.com/',
+    tags: ['C++', 'Embedded Firmware'],
+    location: 'Breslau, ON',
+    start: 'Incoming: May 2027',
+    end: 'Aug 2027',
+    bullets: [],
+  },
+  {
     id: 'waterloo-rocketry',
     logo: waterlooRocketryLogo,
     // Black parts turned white so they show on the dark page.
